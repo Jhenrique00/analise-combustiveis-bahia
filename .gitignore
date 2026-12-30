@@ -1,0 +1,20 @@
+# Ambiente virtual Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Segredos e variáveis de ambiente (nunca subir senhas no Git)
+.env
+.env.*
+!.env.example
+
+# Dados brutos e processados pesados (baixados da ANP)
+data/raw/*.zip
+data/raw/*.csv
+data/processed/*.csv
+
+# Arquivos de sistema / editor
+.DS_Store
+Thumbs.db
+.vscode/

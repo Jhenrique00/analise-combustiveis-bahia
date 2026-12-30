@@ -1,0 +1,136 @@
+name: Atualizar dados ANP (Bahia)
+
+on:
+  schedule:
+    # Roda todo dia às 06:23 UTC (03:23 BRT), fora do pico de 00:00 UTC
+    - cron: "23 6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+
+jobs:
+  atualizar:
+    runs-on: ubuntu-latest
+
+    services:
+      mysql:
+        image: mysql:8.0
+        env:
+          MYSQL_ROOT_PASSWORD: root_actions_temp
+          MYSQL_DATABASE: combustiveis_bahia
+        ports:
+          - 3306:3306
+        options: >-
+          --health-cmd="mysqladmin ping -h 127.0.0.1 -proot_actions_temp"
+          --health-interval=10s
+          --health-timeout=5s
+          --health-retries=10
+
+    steps:
+      - name: Baixar repositório
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Configurar Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"
+
+      - name: Instalar dependências
+        run: pip install -r requirements.txt
+
+      - name: Carregar arquivos da ANP no MySQL temporário e atualizar artefatos
+        id: pipeline
+        env:
+          MYSQL_HOST: 127.0.0.1
+          MYSQL_PORT: "3306"
+          MYSQL_USER: root
+          MYSQL_PASSWORD: root_actions_temp
+          MYSQL_DATABASE: combustiveis_bahia
+          MYSQL_SSL: "false"
+        run: |
+          set -o pipefail
+          python src/02_carregar_banco.py 2>&1 | tee pipeline.log
+          python src/03_gerar_relatorio.py 2>&1 | tee -a pipeline.log
+
+      - name: Verificar se deve commitar (dado novo ou último commit >= 30 dias)
+        id: check_commit
+        if: success()
+        run: |
+          if ! git diff --quiet -- docs/dados/; then
+            echo "deve_commitar=true" >> "$GITHUB_OUTPUT"
+            echo "motivo=Atualização automática de dados da ANP" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+
+          ULTIMO_COMMIT_EPOCH=$(git log -1 --format=%ct)
+          AGORA_EPOCH=$(date +%s)
+          DIAS_SEM_COMMIT=$(( (AGORA_EPOCH - ULTIMO_COMMIT_EPOCH) / 86400 ))
+          echo "Dias desde o último commit: $DIAS_SEM_COMMIT"
+
+          if [ "$DIAS_SEM_COMMIT" -ge 30 ]; then
+            echo "deve_commitar=true" >> "$GITHUB_OUTPUT"
+            echo "motivo=Verificação periódica (mantém rotina ativa)" >> "$GITHUB_OUTPUT"
+          else
+            echo "deve_commitar=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Publicar atualização no GitHub
+        if: success() && steps.check_commit.outputs.deve_commitar == 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/dados/ docs/graficos/ docs/resumo.json README.md
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: ${{ steps.check_commit.outputs.motivo }}"
+            git push
+          fi
+
+      - name: Abrir ou atualizar Issue em caso de erro (sem duplicar)
+        if: failure()
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const fs = require("fs");
+            const log = fs.existsSync("pipeline.log")
+              ? fs.readFileSync("pipeline.log", "utf8").slice(-2500)
+              : "Sem log capturado.";
+
+            const titulo = "[Alerta Automação] Falha ao atualizar dados da ANP";
+            const { data: issues } = await github.rest.issues.listForRepo({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              state: "open",
+            });
+
+            const existente = issues.find((i) => i.title === titulo);
+            const corpo = [
+              `A rotina automática falhou em **${new Date().toISOString()}**.`,
+              `Os últimos gráficos e o README bons foram preservados.`,
+              "",
+              `Execução: ${context.serverUrl}/${context.repo.owner}/${context.repo.repo}/actions/runs/${context.runId}`,
+              "",
+              "```text",
+              log,
+              "```",
+            ].join("\n");
+
+            if (existente) {
+              await github.rest.issues.createComment({
+                owner: context.repo.owner,
+                repo: context.repo.repo,
+                issue_number: existente.number,
+                body: `Nova ocorrência do mesmo erro (sem abrir issue duplicada):\n\n${corpo}`,
+              });
+            } else {
+              await github.rest.issues.create({
+                owner: context.repo.owner,
+                repo: context.repo.repo,
+                title: titulo,
+                body: corpo,
+              });
+            }

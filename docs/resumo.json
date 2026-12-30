@@ -1,0 +1,1114 @@
+{
+  "dados_ate_geral": "2026-11-30",
+  "datas_por_grupo": {
+    "diesel_gnv": {
+      "inicio": "2025-07-01",
+      "fim": "2026-11-30",
+      "qtd_coletas": 20790
+    },
+    "gasolina_etanol": {
+      "inicio": "2025-07-01",
+      "fim": "2026-11-30",
+      "qtd_coletas": 39331
+    }
+  },
+  "ultima_verificacao_brt": "29/12/2026 23:16 (BRT)",
+  "periodo_12_meses_gasolina": {
+    "inicio": "2025-12",
+    "fim": "2026-11"
+  },
+  "total_registros_banco": 60121,
+  "municipios_distintos": 28,
+  "postos_distintos": 659,
+  "gasolina_mais_cara": {
+    "municipio": "LIVRAMENTO DE NOSSA SENHORA",
+    "preco_medio": 7.52
+  },
+  "gasolina_mais_barata": {
+    "municipio": "ALAGOINHAS",
+    "preco_medio": 6.47
+  },
+  "municipios_etanol_compensa": [
+    {
+      "municipio": "BARREIRAS",
+      "relacao_percentual": 66.52
+    },
+    {
+      "municipio": "GUANAMBI",
+      "relacao_percentual": 69.05
+    }
+  ],
+  "precos_recentes_por_cidade": {
+    "ALAGOINHAS": {
+      "DIESEL": {
+        "preco_medio": 7.16,
+        "unidade_medida": "R$ / litro",
+        "data_mais_recente": "2026-11-25",
+        "mes_referencia": "2026-11",
+        "qtd_coletas": 24
+      },
+      "DIESEL S10": {
+        "preco_medio": 7.42,
+        "unidade_medida": "R$ / litro",
+        "data_mais_recente": "2026-11-25",
+        "mes_referencia": "2026-11",
+        "qtd_coletas": 28
+      },
+      "ETANOL": {
+        "preco_medio": 4.27,
+        "unidade_medida": "R$ / litro",
+        "data_mais_recente": "2026-11-25",
+        "mes_referencia": "2026-11",
+        "qtd_coletas": 28
+      },
+      "GASOLINA": {
+        "preco_medio": 6.24,
+        "unidade_medida": "R$ / litro",
+        "data_mais_recente": "2026-11-25",
+        "mes_referencia": "2026-11",
+        "qtd_coletas": 32
+      },
+      "GASOLINA ADITIVADA": {
+        "preco_medio": 6.35,
+        "unidade_medida": "R$ / litro",
+        "data_mais_recente": "2026-11-25",
+        "mes_referencia": "2026-11",
+        "qtd_coletas": 28
+      },
+      "GNV": {
+        "preco_medio": 4.69,
+        "unidade_medida": "R$ / m³",
+        "data_mais_recente": "2026-11-25",
+        "mes_referencia": "2026-11",
+        "qtd_coletas": 8
+      }
+    },
+    "BARREIRAS": {
+      "DIESEL": {
+        "preco_medio": 7.7,
+        "unidade_medida": "R$ / litro",
+        "data_mais_recente": "2026-11-26",
+        "mes_referencia": "2026-11",
+        "qtd_coletas": 35
+      },
+      "DIESEL S10": {
+        "preco_medio": 7.76,
+        "unidade_medida": "R$ / litro",
+        "data_mais_recente": "2026-11-25",
+        "mes_referencia": "2026-11",
+        "qtd_coletas": 37
+      },
+      "ETANOL": {
+        "preco_medio": 4.25,
+        "unidade_medida": "R$ / litro",
+        "data_mais_recente": "2026-11-26",
+        "mes_referencia": "2026-11",
+        "qtd_coletas": 26
+      },
+      "GASOLINA": {
+        "preco_medio": 6.8,
+        "unidade_medida": "R$ / litro",
+        "data_mais_recente": "2026-11-26",
+        "mes_referencia": "2026-11",
+        "qtd_coletas": 30
+      },
+      "GASOLINA ADITIVADA": {
+        "preco_medio": 6.89,
+        "unidade_medida": "R$ / litro",
+        "data_mais_recente": "2026-11-26",
+        "mes_referencia": "2026-11",
+        "qtd_coletas": 35
+      }
+    },
+    "BRUMADO": {
+      "DIESEL": {
+        "preco_medio": 7.78,
+        "unidade_medida": "R$ / litro",
+        "data_mais_recente": "2026-11-23",
+        "mes_referencia": "2026-11",
+        "qtd_coletas": 44
+      },
+      "DIESEL S10": {
+        "preco_medio": 7.85,
+        "unidade_medida": "R$ / litro",
+        "data_mais_recente": "2026-11-23",
+        "mes_referencia": "2026-11",
+        "qtd_coletas": 50
+      },
+      "ETANOL": {
+        "preco_medio": 4.65,
+        "unidade_medida": "R$ / litro",
+        "data_mais_recente": "2026-11-23",
+        "mes_referencia": "2026-11",
+        "qtd_coletas": 55
+      },
+      "GASOLINA": {
+        "preco_medio": 6.81,
+        "unidade_medida": "R$ / litro",
+        "data_mais_recente": "2026-11-23",
+        "mes_referencia": "2026-11",
+        "qtd_coletas": 55
+      },
+      "GASOLINA ADITIVADA": {
+        "preco_medio": 6.93,
+        "unidade_medida": "R$ / litro",
+        "data_mais_recente": "2026-11-23",
+        "mes_referencia": "2026-11",
+        "qtd_coletas": 38
+      }
+    },
+    "CAETITE": {
+      "DIESEL": {
+        "preco_medio": 8.01,
+        "unidade_medida": "R$ / litro",
+        "data_mais_recente": "2026-11-25",
+        "mes_referencia": "2026-11",
+        "qtd_coletas": 24
+      },
+      "DIESEL S10": {
+        "preco_medio": 8.09,
+        "unidade_medida": "R$ / litro",
+        "data_mais_recente": "2026-11-25",
+        "mes_referencia": "2026-11",
+        "qtd_coletas": 20
+      },
+      "ETANOL": {
+        "preco_medio": 4.69,
+        "unidade_medida": "R$ / litro",
+        "data_mais_recente": "2026-11-25",
+        "mes_referencia": "2026-11",
+        "qtd_coletas": 28
+      },
+      "GASOLINA": {
+        "preco_medio": 7.1,
+        "unidade_medida": "R$ / litro",
+        "data_mais_recente": "2026-11-25",
+        "mes_referencia": "2026-11",
+        "qtd_coletas": 32
+      },
+      "GASOLINA ADITIVADA": {
+        "preco_medio": 7.17,
+        "unidade_medida": "R$ / litro",
+        "data_mais_recente": "2026-11-25",
+        "mes_referencia": "2026-11",
+        "qtd_coletas": 28
+      }
+    },
+    "EUNAPOLIS": {
+      "DIESEL": {
+        "preco_medio": 7.71,
+        "unidade_medida": "R$ / litro",
+        "data_mais_recente": "2026-11-26",
+        "mes_referencia": "2026-11",
+        "qtd_coletas": 15
+      },
+      "DIESEL S10": {
+        "preco_medio": 7.88,
+        "unidade_medida": "R$ / litro",
+        "data_mais_recente": "2026-11-26",
+        "mes_referencia": "2026-11",
+        "qtd_coletas": 24
+      },
+      "ETANOL": {
+        "preco_medio": 4.95,
+        "unidade_medida": "R$ / litro",
+        "data_mais_recente": "2026-11-26",
+        "mes_referencia": "2026-11",
+        "qtd_coletas": 24
+      },
+      "GASOLINA": {
+        "preco_medio": 6.86,
+        "unidade_medida": "R$ / litro",
+        "data_mais_recente": "2026-11-26",
+        "mes_referencia": "2026-11",
+        "qtd_coletas": 24
+      },
+      "GASOLINA ADITIVADA": {
+        "preco_medio": 6.98,
+        "unidade_medida": "R$ / litro",
+        "data_mais_recente": "2026-11-26",
+        "mes_referencia": "2026-11",
+        "qtd_coletas": 24
+      }
+    },
+    "FEIRA DE SANTANA": {
+      "DIESEL": {
+        "preco_medio": 7.24,
+        "unidade_medida": "R$ / litro",
+        "data_mais_recente": "2026-11-26",
+        "mes_referencia": "2026-11",
+        "qtd_coletas": 14
+      },
+      "DIESEL S10": {
+        "preco_medio": 7.25,
+        "unidade_medida": "R$ / litro",
+        "data_mais_recente": "2026-11-26",
+        "mes_referencia": "2026-11",
+        "qtd_coletas": 26
+      },
+      "ETANOL": {
+        "preco_medio": 4.28,
+        "unidade_medida": "R$ / litro",
+        "data_mais_recente": "2026-11-26",
+        "mes_referencia": "2026-11",
+        "qtd_coletas": 31
+      },
+      "GASOLINA": {
+        "preco_medio": 6.24,
+        "unidade_medida": "R$ / litro",
+        "data_mais_recente": "2026-11-26",
+        "mes_referencia": "2026-11",
+        "qtd_coletas": 31
+      },
+      "GASOLINA ADITIVADA": {
+        "preco_medio": 6.39,
+        "unidade_medida": "R$ / litro",
+        "data_mais_recente": "2026-11-26",
+        "mes_referencia": "2026-11",
+        "qtd_coletas": 22
+      },
+      "GNV": {
+        "preco_medio": 4.79,
+        "unidade_medida": "R$ / m³",
+        "data_mais_recente": "2026-11-12",
+        "mes_referencia": "2026-11",
+        "qtd_coletas": 4
+      }
+    },
+    "GAVIAO": {
+      "DIESEL": {
+        "preco_medio": 5.7,
+        "unidade_medida": "R$ / litro",
+        "data_mais_recente": "2025-10-14",
+        "mes_referencia": "2025-10",
+        "qtd_coletas": 3
+      },
+      "DIESEL S10": {
+        "preco_medio": 5.8,
+        "unidade_medida": "R$ / litro",
+        "data_mais_recente": "2025-10-14",
+        "mes_referencia": "2025-10",
+        "qtd_coletas": 3
+      },
+      "ETANOL": {
+        "preco_medio": 4.39,
+        "unidade_medida": "R$ / litro",
+        "data_mais_recente": "2025-10-14",
+        "mes_referencia": "2025-10",
+        "qtd_coletas": 3
+      },
+      "GASOLINA": {
+        "preco_medio": 5.99,
+        "unidade_medida": "R$ / litro",
+        "data_mais_recente": "2025-10-14",
+        "mes_referencia": "2025-10",
+        "qtd_coletas": 3
+      }
+    },
+    "GUANAMBI": {
+      "DIESEL": {
+        "preco_medio": 7.65,
+        "unidade_medida": "R$ / litro",
+        "data_mais_recente": "2026-11-30",
+        "mes_referencia": "2026-11",
+        "qtd_coletas": 35
+      },
+      "DIESEL S10": {
+        "preco_medio": 7.72,
+        "unidade_medida": "R$ / litro",
+        "data_mais_recente": "2026-11-30",
+        "mes_referencia": "2026-11",
+        "qtd_coletas": 35
+      },
+      "ETANOL": {
+        "preco_medio": 4.46,
+        "unidade_medida": "R$ / litro",
+        "data_mais_recente": "2026-11-30",
+        "mes_referencia": "2026-11",
+        "qtd_coletas": 40
+      },
+      "GASOLINA": {
+        "preco_medio": 6.71,
+        "unidade_medida": "R$ / litro",
+        "data_mais_recente": "2026-11-30",
+        "mes_referencia": "2026-11",
+        "qtd_coletas": 40
+      },
+      "GASOLINA ADITIVADA": {
+        "preco_medio": 6.78,
+        "unidade_medida": "R$ / litro",
+        "data_mais_recente": "2026-11-30",
+        "mes_referencia": "2026-11",
+        "qtd_coletas": 20
+      }
+    },
+    "ILHEUS": {
+      "DIESEL": {
+        "preco_medio": 8.03,
+        "unidade_medida": "R$ / litro",
+        "data_mais_recente": "2026-11-30",
+        "mes_referencia": "2026-11",
+        "qtd_coletas": 13
+      },
+      "DIESEL S10": {
+        "preco_medio": 8.09,
+        "unidade_medida": "R$ / litro",
+        "data_mais_recente": "2026-11-30",
+        "mes_referencia": "2026-11",
+        "qtd_coletas": 24
+      },
+      "ETANOL": {
+        "preco_medio": 4.76,
+        "unidade_medida": "R$ / litro",
+        "data_mais_recente": "2026-11-30",
+        "mes_referencia": "2026-11",
+        "qtd_coletas": 42
+      },
+      "GASOLINA": {
+        "preco_medio": 6.82,
+        "unidade_medida": "R$ / litro",
+        "data_mais_recente": "2026-11-30",
+        "mes_referencia": "2026-11",
+        "qtd_coletas": 42
+      },
+      "GASOLINA ADITIVADA": {
+        "preco_medio": 6.9,
+        "unidade_medida": "R$ / litro",
+        "data_mais_recente": "2026-11-30",
+        "mes_referencia": "2026-11",
+        "qtd_coletas": 38
+      },
+      "GNV": {
+        "preco_medio": 5.43,
+        "unidade_medida": "R$ / m³",
+        "data_mais_recente": "2026-11-30",
+        "mes_referencia": "2026-11",
+        "qtd_coletas": 4
+      }
+    },
+    "IPIRA": {
+      "DIESEL": {
+        "preco_medio": 7.55,
+        "unidade_medida": "R$ / litro",
+        "data_mais_recente": "2026-11-26",
+        "mes_referencia": "2026-11",
+        "qtd_coletas": 20
+      },
+      "DIESEL S10": {
+        "preco_medio": 7.73,
+        "unidade_medida": "R$ / litro",
+        "data_mais_recente": "2026-11-26",
+        "mes_referencia": "2026-11",
+        "qtd_coletas": 16
+      },
+      "ETANOL": {
+        "preco_medio": 4.43,
+        "unidade_medida": "R$ / litro",
+        "data_mais_recente": "2026-11-26",
+        "mes_referencia": "2026-11",
+        "qtd_coletas": 27
+      },
+      "GASOLINA": {
+        "preco_medio": 6.33,
+        "unidade_medida": "R$ / litro",
+        "data_mais_recente": "2026-11-26",
+        "mes_referencia": "2026-11",
+        "qtd_coletas": 28
+      },
+      "GASOLINA ADITIVADA": {
+        "preco_medio": 6.37,
+        "unidade_medida": "R$ / litro",
+        "data_mais_recente": "2026-11-26",
+        "mes_referencia": "2026-11",
+        "qtd_coletas": 11
+      }
+    },
+    "IRECE": {
+      "DIESEL": {
+        "preco_medio": 7.98,
+        "unidade_medida": "R$ / litro",
+        "data_mais_recente": "2026-11-26",
+        "mes_referencia": "2026-11",
+        "qtd_coletas": 24
+      },
+      "DIESEL S10": {
+        "preco_medio": 8.1,
+        "unidade_medida": "R$ / litro",
+        "data_mais_recente": "2026-11-26",
+        "mes_referencia": "2026-11",
+        "qtd_coletas": 28
+      },
+      "ETANOL": {
+        "preco_medio": 4.62,
+        "unidade_medida": "R$ / litro",
+        "data_mais_recente": "2026-11-26",
+        "mes_referencia": "2026-11",
+        "qtd_coletas": 20
+      },
+      "GASOLINA": {
+        "preco_medio": 6.68,
+        "unidade_medida": "R$ / litro",
+        "data_mais_recente": "2026-11-26",
+        "mes_referencia": "2026-11",
+        "qtd_coletas": 28
+      },
+      "GASOLINA ADITIVADA": {
+        "preco_medio": 6.77,
+        "unidade_medida": "R$ / litro",
+        "data_mais_recente": "2026-11-26",
+        "mes_referencia": "2026-11",
+        "qtd_coletas": 16
+      }
+    },
+    "ITABUNA": {
+      "DIESEL": {
+        "preco_medio": 7.19,
+        "unidade_medida": "R$ / litro",
+        "data_mais_recente": "2026-11-27",
+        "mes_referencia": "2026-11",
+        "qtd_coletas": 18
+      },
+      "DIESEL S10": {
+        "preco_medio": 7.24,
+        "unidade_medida": "R$ / litro",
+        "data_mais_recente": "2026-11-27",
+        "mes_referencia": "2026-11",
+        "qtd_coletas": 19
+      },
+      "ETANOL": {
+        "preco_medio": 4.71,
+        "unidade_medida": "R$ / litro",
+        "data_mais_recente": "2026-11-27",
+        "mes_referencia": "2026-11",
+        "qtd_coletas": 19
+      },
+      "GASOLINA": {
+        "preco_medio": 6.75,
+        "unidade_medida": "R$ / litro",
+        "data_mais_recente": "2026-11-27",
+        "mes_referencia": "2026-11",
+        "qtd_coletas": 24
+      },
+      "GASOLINA ADITIVADA": {
+        "preco_medio": 6.81,
+        "unidade_medida": "R$ / litro",
+        "data_mais_recente": "2026-11-27",
+        "mes_referencia": "2026-11",
+        "qtd_coletas": 22
+      },
+      "GNV": {
+        "preco_medio": 5.45,
+        "unidade_medida": "R$ / m³",
+        "data_mais_recente": "2026-11-20",
+        "mes_referencia": "2026-11",
+        "qtd_coletas": 4
+      }
+    },
+    "ITAMARAJU": {
+      "DIESEL": {
+        "preco_medio": 6.82,
+        "unidade_medida": "R$ / litro",
+        "data_mais_recente": "2026-11-25",
+        "mes_referencia": "2026-11",
+        "qtd_coletas": 14
+      },
+      "DIESEL S10": {
+        "preco_medio": 7.17,
+        "unidade_medida": "R$ / litro",
+        "data_mais_recente": "2026-11-26",
+        "mes_referencia": "2026-11",
+        "qtd_coletas": 17
+      },
+      "ETANOL": {
+        "preco_medio": 4.85,
+        "unidade_medida": "R$ / litro",
+        "data_mais_recente": "2026-11-26",
+        "mes_referencia": "2026-11",
+        "qtd_coletas": 24
+      },
+      "GASOLINA": {
+        "preco_medio": 6.98,
+        "unidade_medida": "R$ / litro",
+        "data_mais_recente": "2026-11-26",
+        "mes_referencia": "2026-11",
+        "qtd_coletas": 25
+      },
+      "GASOLINA ADITIVADA": {
+        "preco_medio": 7.11,
+        "unidade_medida": "R$ / litro",
+        "data_mais_recente": "2026-11-26",
+        "mes_referencia": "2026-11",
+        "qtd_coletas": 15
+      }
+    },
+    "JACOBINA": {
+      "DIESEL": {
+        "preco_medio": 7.56,
+        "unidade_medida": "R$ / litro",
+        "data_mais_recente": "2026-11-17",
+        "mes_referencia": "2026-11",
+        "qtd_coletas": 29
+      },
+      "DIESEL S10": {
+        "preco_medio": 7.81,
+        "unidade_medida": "R$ / litro",
+        "data_mais_recente": "2026-11-17",
+        "mes_referencia": "2026-11",
+        "qtd_coletas": 28
+      },
+      "ETANOL": {
+        "preco_medio": 4.53,
+        "unidade_medida": "R$ / litro",
+        "data_mais_recente": "2026-11-17",
+        "mes_referencia": "2026-11",
+        "qtd_coletas": 32
+      },
+      "GASOLINA": {
+        "preco_medio": 6.73,
+        "unidade_medida": "R$ / litro",
+        "data_mais_recente": "2026-11-17",
+        "mes_referencia": "2026-11",
+        "qtd_coletas": 31
+      },
+      "GASOLINA ADITIVADA": {
+        "preco_medio": 6.76,
+        "unidade_medida": "R$ / litro",
+        "data_mais_recente": "2026-11-17",
+        "mes_referencia": "2026-11",
+        "qtd_coletas": 30
+      }
+    },
+    "JAGUAQUARA": {
+      "DIESEL": {
+        "preco_medio": 7.44,
+        "unidade_medida": "R$ / litro",
+        "data_mais_recente": "2026-11-30",
+        "mes_referencia": "2026-11",
+        "qtd_coletas": 29
+      },
+      "DIESEL S10": {
+        "preco_medio": 7.6,
+        "unidade_medida": "R$ / litro",
+        "data_mais_recente": "2026-11-30",
+        "mes_referencia": "2026-11",
+        "qtd_coletas": 29
+      },
+      "ETANOL": {
+        "preco_medio": 4.69,
+        "unidade_medida": "R$ / litro",
+        "data_mais_recente": "2026-11-30",
+        "mes_referencia": "2026-11",
+        "qtd_coletas": 34
+      },
+      "GASOLINA": {
+        "preco_medio": 6.57,
+        "unidade_medida": "R$ / litro",
+        "data_mais_recente": "2026-11-30",
+        "mes_referencia": "2026-11",
+        "qtd_coletas": 35
+      },
+      "GASOLINA ADITIVADA": {
+        "preco_medio": 6.89,
+        "unidade_medida": "R$ / litro",
+        "data_mais_recente": "2026-11-30",
+        "mes_referencia": "2026-11",
+        "qtd_coletas": 5
+      }
+    },
+    "JEQUIE": {
+      "DIESEL": {
+        "preco_medio": 7.79,
+        "unidade_medida": "R$ / litro",
+        "data_mais_recente": "2026-11-30",
+        "mes_referencia": "2026-11",
+        "qtd_coletas": 40
+      },
+      "DIESEL S10": {
+        "preco_medio": 7.92,
+        "unidade_medida": "R$ / litro",
+        "data_mais_recente": "2026-11-30",
+        "mes_referencia": "2026-11",
+        "qtd_coletas": 37
+      },
+      "ETANOL": {
+        "preco_medio": 4.43,
+        "unidade_medida": "R$ / litro",
+        "data_mais_recente": "2026-11-30",
+        "mes_referencia": "2026-11",
+        "qtd_coletas": 59
+      },
+      "GASOLINA": {
+        "preco_medio": 6.57,
+        "unidade_medida": "R$ / litro",
+        "data_mais_recente": "2026-11-30",
+        "mes_referencia": "2026-11",
+        "qtd_coletas": 60
+      },
+      "GASOLINA ADITIVADA": {
+        "preco_medio": 6.76,
+        "unidade_medida": "R$ / litro",
+        "data_mais_recente": "2026-11-30",
+        "mes_referencia": "2026-11",
+        "qtd_coletas": 29
+      }
+    },
+    "JUAZEIRO": {
+      "DIESEL": {
+        "preco_medio": 6.98,
+        "unidade_medida": "R$ / litro",
+        "data_mais_recente": "2026-11-25",
+        "mes_referencia": "2026-11",
+        "qtd_coletas": 15
+      },
+      "DIESEL S10": {
+        "preco_medio": 7.08,
+        "unidade_medida": "R$ / litro",
+        "data_mais_recente": "2026-11-25",
+        "mes_referencia": "2026-11",
+        "qtd_coletas": 19
+      },
+      "ETANOL": {
+        "preco_medio": 5.06,
+        "unidade_medida": "R$ / litro",
+        "data_mais_recente": "2026-11-25",
+        "mes_referencia": "2026-11",
+        "qtd_coletas": 22
+      },
+      "GASOLINA": {
+        "preco_medio": 6.98,
+        "unidade_medida": "R$ / litro",
+        "data_mais_recente": "2026-11-25",
+        "mes_referencia": "2026-11",
+        "qtd_coletas": 26
+      },
+      "GASOLINA ADITIVADA": {
+        "preco_medio": 7.21,
+        "unidade_medida": "R$ / litro",
+        "data_mais_recente": "2026-11-25",
+        "mes_referencia": "2026-11",
+        "qtd_coletas": 15
+      }
+    },
+    "LIVRAMENTO DE NOSSA SENHORA": {
+      "DIESEL": {
+        "preco_medio": 7.63,
+        "unidade_medida": "R$ / litro",
+        "data_mais_recente": "2026-11-26",
+        "mes_referencia": "2026-11",
+        "qtd_coletas": 10
+      },
+      "DIESEL S10": {
+        "preco_medio": 7.77,
+        "unidade_medida": "R$ / litro",
+        "data_mais_recente": "2026-11-26",
+        "mes_referencia": "2026-11",
+        "qtd_coletas": 13
+      },
+      "ETANOL": {
+        "preco_medio": 5.16,
+        "unidade_medida": "R$ / litro",
+        "data_mais_recente": "2026-11-26",
+        "mes_referencia": "2026-11",
+        "qtd_coletas": 10
+      },
+      "GASOLINA": {
+        "preco_medio": 7.04,
+        "unidade_medida": "R$ / litro",
+        "data_mais_recente": "2026-11-26",
+        "mes_referencia": "2026-11",
+        "qtd_coletas": 14
+      },
+      "GASOLINA ADITIVADA": {
+        "preco_medio": 7.06,
+        "unidade_medida": "R$ / litro",
+        "data_mais_recente": "2026-11-26",
+        "mes_referencia": "2026-11",
+        "qtd_coletas": 5
+      }
+    },
+    "PAULO AFONSO": {
+      "DIESEL": {
+        "preco_medio": 7.53,
+        "unidade_medida": "R$ / litro",
+        "data_mais_recente": "2026-11-30",
+        "mes_referencia": "2026-11",
+        "qtd_coletas": 12
+      },
+      "DIESEL S10": {
+        "preco_medio": 7.58,
+        "unidade_medida": "R$ / litro",
+        "data_mais_recente": "2026-11-30",
+        "mes_referencia": "2026-11",
+        "qtd_coletas": 21
+      },
+      "ETANOL": {
+        "preco_medio": 4.81,
+        "unidade_medida": "R$ / litro",
+        "data_mais_recente": "2026-11-30",
+        "mes_referencia": "2026-11",
+        "qtd_coletas": 24
+      },
+      "GASOLINA": {
+        "preco_medio": 6.48,
+        "unidade_medida": "R$ / litro",
+        "data_mais_recente": "2026-11-30",
+        "mes_referencia": "2026-11",
+        "qtd_coletas": 33
+      },
+      "GASOLINA ADITIVADA": {
+        "preco_medio": 6.59,
+        "unidade_medida": "R$ / litro",
+        "data_mais_recente": "2026-11-30",
+        "mes_referencia": "2026-11",
+        "qtd_coletas": 33
+      }
+    },
+    "POCOES": {
+      "DIESEL": {
+        "preco_medio": 6.9,
+        "unidade_medida": "R$ / litro",
+        "data_mais_recente": "2026-11-30",
+        "mes_referencia": "2026-11",
+        "qtd_coletas": 31
+      },
+      "DIESEL S10": {
+        "preco_medio": 6.92,
+        "unidade_medida": "R$ / litro",
+        "data_mais_recente": "2026-11-30",
+        "mes_referencia": "2026-11",
+        "qtd_coletas": 22
+      },
+      "ETANOL": {
+        "preco_medio": 4.44,
+        "unidade_medida": "R$ / litro",
+        "data_mais_recente": "2026-11-30",
+        "mes_referencia": "2026-11",
+        "qtd_coletas": 35
+      },
+      "GASOLINA": {
+        "preco_medio": 6.37,
+        "unidade_medida": "R$ / litro",
+        "data_mais_recente": "2026-11-30",
+        "mes_referencia": "2026-11",
+        "qtd_coletas": 35
+      },
+      "GASOLINA ADITIVADA": {
+        "preco_medio": 6.36,
+        "unidade_medida": "R$ / litro",
+        "data_mais_recente": "2026-11-30",
+        "mes_referencia": "2026-11",
+        "qtd_coletas": 9
+      }
+    },
+    "PORTO SEGURO": {
+      "DIESEL": {
+        "preco_medio": 8.58,
+        "unidade_medida": "R$ / litro",
+        "data_mais_recente": "2026-11-26",
+        "mes_referencia": "2026-11",
+        "qtd_coletas": 12
+      },
+      "DIESEL S10": {
+        "preco_medio": 8.41,
+        "unidade_medida": "R$ / litro",
+        "data_mais_recente": "2026-11-26",
+        "mes_referencia": "2026-11",
+        "qtd_coletas": 15
+      },
+      "ETANOL": {
+        "preco_medio": 4.82,
+        "unidade_medida": "R$ / litro",
+        "data_mais_recente": "2026-11-26",
+        "mes_referencia": "2026-11",
+        "qtd_coletas": 15
+      },
+      "GASOLINA": {
+        "preco_medio": 6.93,
+        "unidade_medida": "R$ / litro",
+        "data_mais_recente": "2026-11-26",
+        "mes_referencia": "2026-11",
+        "qtd_coletas": 19
+      },
+      "GASOLINA ADITIVADA": {
+        "preco_medio": 7.05,
+        "unidade_medida": "R$ / litro",
+        "data_mais_recente": "2026-11-26",
+        "mes_referencia": "2026-11",
+        "qtd_coletas": 17
+      }
+    },
+    "SALVADOR": {
+      "DIESEL": {
+        "preco_medio": 7.39,
+        "unidade_medida": "R$ / litro",
+        "data_mais_recente": "2026-11-18",
+        "mes_referencia": "2026-11",
+        "qtd_coletas": 2
+      },
+      "DIESEL S10": {
+        "preco_medio": 7.6,
+        "unidade_medida": "R$ / litro",
+        "data_mais_recente": "2026-11-30",
+        "mes_referencia": "2026-11",
+        "qtd_coletas": 45
+      },
+      "ETANOL": {
+        "preco_medio": 4.58,
+        "unidade_medida": "R$ / litro",
+        "data_mais_recente": "2026-11-30",
+        "mes_referencia": "2026-11",
+        "qtd_coletas": 70
+      },
+      "GASOLINA": {
+        "preco_medio": 6.43,
+        "unidade_medida": "R$ / litro",
+        "data_mais_recente": "2026-11-30",
+        "mes_referencia": "2026-11",
+        "qtd_coletas": 99
+      },
+      "GASOLINA ADITIVADA": {
+        "preco_medio": 6.61,
+        "unidade_medida": "R$ / litro",
+        "data_mais_recente": "2026-11-30",
+        "mes_referencia": "2026-11",
+        "qtd_coletas": 98
+      },
+      "GNV": {
+        "preco_medio": 4.7,
+        "unidade_medida": "R$ / m³",
+        "data_mais_recente": "2026-11-30",
+        "mes_referencia": "2026-11",
+        "qtd_coletas": 26
+      }
+    },
+    "SANTO ANTONIO DE JESUS": {
+      "DIESEL": {
+        "preco_medio": 7.39,
+        "unidade_medida": "R$ / litro",
+        "data_mais_recente": "2026-11-23",
+        "mes_referencia": "2026-11",
+        "qtd_coletas": 17
+      },
+      "DIESEL S10": {
+        "preco_medio": 7.47,
+        "unidade_medida": "R$ / litro",
+        "data_mais_recente": "2026-11-23",
+        "mes_referencia": "2026-11",
+        "qtd_coletas": 22
+      },
+      "ETANOL": {
+        "preco_medio": 4.9,
+        "unidade_medida": "R$ / litro",
+        "data_mais_recente": "2026-11-23",
+        "mes_referencia": "2026-11",
+        "qtd_coletas": 23
+      },
+      "GASOLINA": {
+        "preco_medio": 6.9,
+        "unidade_medida": "R$ / litro",
+        "data_mais_recente": "2026-11-23",
+        "mes_referencia": "2026-11",
+        "qtd_coletas": 23
+      },
+      "GASOLINA ADITIVADA": {
+        "preco_medio": 6.92,
+        "unidade_medida": "R$ / litro",
+        "data_mais_recente": "2026-11-23",
+        "mes_referencia": "2026-11",
+        "qtd_coletas": 21
+      }
+    },
+    "SENHOR DO BONFIM": {
+      "DIESEL": {
+        "preco_medio": 7.85,
+        "unidade_medida": "R$ / litro",
+        "data_mais_recente": "2026-11-30",
+        "mes_referencia": "2026-11",
+        "qtd_coletas": 52
+      },
+      "DIESEL S10": {
+        "preco_medio": 7.94,
+        "unidade_medida": "R$ / litro",
+        "data_mais_recente": "2026-11-30",
+        "mes_referencia": "2026-11",
+        "qtd_coletas": 47
+      },
+      "ETANOL": {
+        "preco_medio": 4.79,
+        "unidade_medida": "R$ / litro",
+        "data_mais_recente": "2026-11-30",
+        "mes_referencia": "2026-11",
+        "qtd_coletas": 65
+      },
+      "GASOLINA": {
+        "preco_medio": 6.87,
+        "unidade_medida": "R$ / litro",
+        "data_mais_recente": "2026-11-30",
+        "mes_referencia": "2026-11",
+        "qtd_coletas": 74
+      },
+      "GASOLINA ADITIVADA": {
+        "preco_medio": 6.96,
+        "unidade_medida": "R$ / litro",
+        "data_mais_recente": "2026-11-30",
+        "mes_referencia": "2026-11",
+        "qtd_coletas": 28
+      }
+    },
+    "SERRINHA": {
+      "DIESEL": {
+        "preco_medio": 7.21,
+        "unidade_medida": "R$ / litro",
+        "data_mais_recente": "2026-11-30",
+        "mes_referencia": "2026-11",
+        "qtd_coletas": 24
+      },
+      "DIESEL S10": {
+        "preco_medio": 7.37,
+        "unidade_medida": "R$ / litro",
+        "data_mais_recente": "2026-11-30",
+        "mes_referencia": "2026-11",
+        "qtd_coletas": 38
+      },
+      "ETANOL": {
+        "preco_medio": 4.29,
+        "unidade_medida": "R$ / litro",
+        "data_mais_recente": "2026-11-30",
+        "mes_referencia": "2026-11",
+        "qtd_coletas": 38
+      },
+      "GASOLINA": {
+        "preco_medio": 6.62,
+        "unidade_medida": "R$ / litro",
+        "data_mais_recente": "2026-11-30",
+        "mes_referencia": "2026-11",
+        "qtd_coletas": 43
+      },
+      "GASOLINA ADITIVADA": {
+        "preco_medio": 6.69,
+        "unidade_medida": "R$ / litro",
+        "data_mais_recente": "2026-11-30",
+        "mes_referencia": "2026-11",
+        "qtd_coletas": 29
+      }
+    },
+    "TEIXEIRA DE FREITAS": {
+      "DIESEL": {
+        "preco_medio": 7.31,
+        "unidade_medida": "R$ / litro",
+        "data_mais_recente": "2026-11-30",
+        "mes_referencia": "2026-11",
+        "qtd_coletas": 20
+      },
+      "DIESEL S10": {
+        "preco_medio": 7.43,
+        "unidade_medida": "R$ / litro",
+        "data_mais_recente": "2026-11-30",
+        "mes_referencia": "2026-11",
+        "qtd_coletas": 25
+      },
+      "ETANOL": {
+        "preco_medio": 4.71,
+        "unidade_medida": "R$ / litro",
+        "data_mais_recente": "2026-11-30",
+        "mes_referencia": "2026-11",
+        "qtd_coletas": 30
+      },
+      "GASOLINA": {
+        "preco_medio": 7.02,
+        "unidade_medida": "R$ / litro",
+        "data_mais_recente": "2026-11-30",
+        "mes_referencia": "2026-11",
+        "qtd_coletas": 33
+      },
+      "GASOLINA ADITIVADA": {
+        "preco_medio": 7.1,
+        "unidade_medida": "R$ / litro",
+        "data_mais_recente": "2026-11-30",
+        "mes_referencia": "2026-11",
+        "qtd_coletas": 20
+      }
+    },
+    "VALENCA": {
+      "DIESEL": {
+        "preco_medio": 7.4,
+        "unidade_medida": "R$ / litro",
+        "data_mais_recente": "2026-11-30",
+        "mes_referencia": "2026-11",
+        "qtd_coletas": 24
+      },
+      "DIESEL S10": {
+        "preco_medio": 7.53,
+        "unidade_medida": "R$ / litro",
+        "data_mais_recente": "2026-11-30",
+        "mes_referencia": "2026-11",
+        "qtd_coletas": 27
+      },
+      "ETANOL": {
+        "preco_medio": 4.99,
+        "unidade_medida": "R$ / litro",
+        "data_mais_recente": "2026-11-30",
+        "mes_referencia": "2026-11",
+        "qtd_coletas": 28
+      },
+      "GASOLINA": {
+        "preco_medio": 7.01,
+        "unidade_medida": "R$ / litro",
+        "data_mais_recente": "2026-11-30",
+        "mes_referencia": "2026-11",
+        "qtd_coletas": 28
+      },
+      "GASOLINA ADITIVADA": {
+        "preco_medio": 7.02,
+        "unidade_medida": "R$ / litro",
+        "data_mais_recente": "2026-11-30",
+        "mes_referencia": "2026-11",
+        "qtd_coletas": 24
+      }
+    },
+    "VITORIA DA CONQUISTA": {
+      "DIESEL": {
+        "preco_medio": 7.25,
+        "unidade_medida": "R$ / litro",
+        "data_mais_recente": "2026-11-30",
+        "mes_referencia": "2026-11",
+        "qtd_coletas": 37
+      },
+      "DIESEL S10": {
+        "preco_medio": 7.44,
+        "unidade_medida": "R$ / litro",
+        "data_mais_recente": "2026-11-30",
+        "mes_referencia": "2026-11",
+        "qtd_coletas": 44
+      },
+      "ETANOL": {
+        "preco_medio": 4.58,
+        "unidade_medida": "R$ / litro",
+        "data_mais_recente": "2026-11-30",
+        "mes_referencia": "2026-11",
+        "qtd_coletas": 59
+      },
+      "GASOLINA": {
+        "preco_medio": 6.99,
+        "unidade_medida": "R$ / litro",
+        "data_mais_recente": "2026-11-30",
+        "mes_referencia": "2026-11",
+        "qtd_coletas": 75
+      },
+      "GASOLINA ADITIVADA": {
+        "preco_medio": 7.08,
+        "unidade_medida": "R$ / litro",
+        "data_mais_recente": "2026-11-30",
+        "mes_referencia": "2026-11",
+        "qtd_coletas": 58
+      },
+      "GNV": {
+        "preco_medio": 6.49,
+        "unidade_medida": "R$ / m³",
+        "data_mais_recente": "2026-11-30",
+        "mes_referencia": "2026-11",
+        "qtd_coletas": 5
+      }
+    }
+  }
+}
