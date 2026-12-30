@@ -1,7 +1,8 @@
 # Análise de Preços de Combustíveis na Bahia (ANP)
 
+> **App online (Streamlit):** https://combustiveis-bahia.streamlit.app  
 > **Dados até:** `30/11/2026`  
-> **Última verificação:** `29/12/2026 23:16 (BRT)`
+> **Última verificação:** `29/12/2026 23:33 (BRT)`
 
 Projeto de portfólio em **Python, Pandas, SQL (MySQL), Matplotlib e Streamlit** que acompanha automaticamente os preços de combustíveis automotivos na Bahia usando os dados abertos oficiais da **ANP**, sempre recortando os **últimos 12 meses de calendário fechados**.
 
